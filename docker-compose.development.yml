@@ -1,0 +1,11 @@
+services:
+  wordpress:
+    build: 
+      target: development
+    volumes:
+      - ./wordpress/:/var/www/html/
+    environment:
+      - WP_ENV=development
+  mariadb:
+    ports:
+      - 127.0.0.1:3306:3306

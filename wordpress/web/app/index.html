@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Bio Bio Sociales</title>
+        <link rel="shortcut icon" href="https://www.biobiochile.cl/assets/biobiochile/img/icons/icon-16x16.png" type="image/x-icon">
+        <link rel="stylesheet" href="https://libs.biobiochile.cl/bbcl/fontawesome-pro-5.0.9/css/fontawesome-all.min.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="//libs.biobiochile.cl/bbcltv-2019/bootstrap-4.2.1/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="/css/index.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <!-- Script de anuncios   -->
+        <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+        <script>
+            var googletag = googletag || {}
+            googletag.cmd = googletag.cmd || []
+
+            googletag.cmd.push(function () {
+                googletag.pubads().enableSingleRequest()
+                googletag.pubads().setTargeting('tipo', 'landing-social')
+                googletag.pubads().collapseEmptyDivs()
+                googletag.pubads().setCentering(true)
+                googletag.pubads().enableLazyLoad({
+                    fetchMarginPercent: 200,
+                    renderMarginPercent: 200,
+                    mobileScaling: 1.0
+                });
+                googletag.enableServices()
+            })
+        </script>
+    </head>
+    <body>
+
+        <!-- ANUNCIO AD-TOP-->
+        <div id="ad_top" class="ad-cabecera mx-auto my-2" style="display: none;">
+            <script>
+                googletag.cmd.push(() => {
+                    googletag.defineSlot('/1098385/biobiocl/ad_top', [], 'ad_top')
+                        .defineSizeMapping(googletag.sizeMapping()
+                            .addSize([992, 0], [970, 90])
+                            .addSize([0, 0], [320, 100])
+                            .build())
+                        .addService(googletag.pubads());
+                    googletag.display("ad_top");
+                });
+            </script>
+        </div>  
+        
+        <!-- HEADER-->
+        <header>
+            <div class="bbcl-logo">
+                <a href="https://www.biobiochile.cl/">
+                    <img src="/assets/img/sociales-biobio-header.png" alt="bbcl-logo" >
+                </a>
+            </div>
+
+            <!-- BTN COMPARTIR-->
+            <button class="share-btn" id="shareToggle" aria-label="Compartir">
+                <svg class="icon"><use href="#icon-share"></use></svg>
+            </button>
+            <!-- Menú RRSS -->
+            <nav class="rrss-menu" id="rrssMenu">
+                <a href="https://www.facebook.com/tvbiobio" target="_white" aria-label="Facebook">
+                    <svg class="icon"><use href="#icon-facebook"style="color: white; width: 9px; height: 16px;"></use></svg>
+                </a>
+                <a href="https://x.com/tvbiobio" target="_blank" aria-label="X">
+                    <svg class="icon"><use href="#icon-x"style="color: white; width: 16px; height: 14px;"></use></svg>
+                </a>
+                <a href="https://www.instagram.com/biobiotv/" target="_white" aria-label="Instagram">
+                    <svg class="icon"><use href="#icon-instagram"></use></svg>
+                </a>
+                <a href="https://www.youtube.com/@BioBioChile" target="_white" aria-label="YouTube">
+                    <svg class="icon"><use href="#icon-youtube"></use></svg>
+                </a>
+                <a href="https://cl.linkedin.com/company/biobiochile" target="_white" aria-label="LinkedIn">
+                    <svg class="icon"><use href="#icon-linkedin"></use></svg>
+                </a>
+            </nav>
+        </header>
+        <!-- /HEADER-->
+        <!-- Contenedor del SVG (inyectado con JS) -->
+        <div id="svg-container"></div>
+       
+        <main class="main-layout">
+            <div class="main-content">
+                    <!--LOGO-->
+                <div class="sociales-logo mx-auto">
+                    <img src="/assets/img/sociales-logo.png" alt="sociales-logo">
+                </div>
+
+                <div class="text-container mx-auto">
+                    Ingresa el nombre del evento o palabra clave para buscar
+                </div>
+
+                <!-- BUSCADOR -->
+                <section class="buscador-container">
+                    <form class="buscador-form" action="#" method="get">
+                        <div class="input-group">
+                        <span class="icono-buscar">
+                            <i class="fal fa-search"></i>
+                        </span>
+
+                        <input type="text" placeholder="Buscar evento" name="q" class="input-buscar" />
+
+                        <button type="submit" class="btn-buscar">Buscar</button>
+                        </div>
+                    </form>
+                </section>
+                <!-- /BUSCADOR-->
+                <div class="text-revisa-los-ultimos mx-auto">
+                    Revisa los últimos eventos sociales
+                </div>
+
+                <!-- Carrusel ultimos eventos sociales-->
+                <section class="eventos-section">
+
+                    <div class="swiper eventos-swiper">
+                        <div class="swiper-wrapper">
+
+                            <!-- Slide 1 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento.png" alt="Evento 1">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento1.png" alt="Evento 2">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento2-foto.png" alt="Evento 3">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+                            <!-- Slide 4 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento2.png" alt="Evento 4">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento3.png" alt="Evento 5">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 6 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento4.png" alt="Evento 6">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+                            <!-- Slide 7 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento6.png" alt="Evento 7">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+                            <!-- Slide 8 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento1.png" alt="Evento 8">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+                            <!-- Slide 9 -->
+                            <div class="swiper-slide">
+                                <div class="evento-card">
+                                    <img src="/assets/img/evento1.png" alt="Evento 9">
+                                    <p class="evento-nombre">Nombre del evento</p>
+                                </div>
+                            </div>
+
+                            
+                        </div>
+
+                        <!-- Flechas -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </section>
+
+                <div class="ad-middle1-container mx-auto" id="ad_middle1" style="display: none;">
+                    <script>
+                        googletag.cmd.push(() => {
+                            googletag.defineSlot('/1098385/biobiocl/ad_middle1', [], 'ad_middle1')
+                                .defineSizeMapping(googletag.sizeMapping()
+                                    .addSize([0, 0], [300, 400])
+                                    .build())
+                                .addService(googletag.pubads());
+                            googletag.display("ad_middle1");
+                        });
+                    </script>
+                </div>
+            </div>
+            
+
+            <aside class="ad-right-container">
+                <div class="ad-right" id="ad_sky" style="display: none;">
+                    <script>
+                        googletag.cmd.push(() => {
+                            googletag.defineSlot('/1098385/biobiocl/ad_sky', [], 'ad_sky')
+                                .defineSizeMapping(googletag.sizeMapping()
+                                    .addSize([992, 0], [160, 600])
+                                    .build())
+                                .addService(googletag.pubads());
+                            googletag.display("ad_sky");
+                        });
+                    </script>
+                </div>
+            </aside>
+
+
+        </main>
+
+
+        <footer>
+            <div class="bbcl-footer-logo mx-auto"> 
+                <a href="https://www.biobiochile.cl/">
+                    <img src="/assets/img/logo-bbcl-footer.png" alt="logo-bbcl" >
+                </a>
+            </div>
+            <div class="footer-text mx-auto">
+                Desarrollado por Bío Bío Comunicaciones 
+                <br>
+                Concepción - Chile
+            </div>
+        </footer>
+        
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/logswiper-bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</html>

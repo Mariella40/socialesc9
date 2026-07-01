@@ -1,0 +1,45 @@
+services:
+  wordpress:
+    build:
+      context: ./wordpress
+      args:
+        - UID=${UID}
+        - GID=${GID}
+    environment:
+      - WP_ENV=production
+      - WP_HOME=${WORDPRESS_PROTOCOL:-http}://${WORDPRESS_DOMAIN}
+      - DB_HOST=${WORDPRESS_DB_HOST}
+      - DB_NAME=${MARIADB_DATABASE}
+      - DB_USER=${MARIADB_USER}
+      - DB_PASSWORD=${MARIADB_PASSWORD}
+      - WORDPRESS_DOMAIN=${WORDPRESS_DOMAIN}
+      - AUTH_KEY=${WORDPRESS_AUTH_KEY}
+      - SECURE_AUTH_KEY=${WORDPRESS_SECURE_AUTH_KEY}
+      - LOGGED_IN_KEY=${WORDPRESS_LOGGED_IN_KEY}
+      - NONCE_KEY=${WORDPRESS_NONCE_KEY}
+      - AUTH_SALT=${WORDPRESS_AUTH_SALT}
+      - SECURE_AUTH_SALT=${WORDPRESS_SECURE_AUTH_SALT}
+      - LOGGED_IN_SALT=${WORDPRESS_LOGGED_IN_SALT}
+      - NONCE_SALT=${WORDPRESS_NONCE_SALT}
+    volumes:
+      - ./configs/apache2/:/etc/apache2/sites-enabled/:ro
+      - ./wordpress/web/app/uploads/:/var/www/html/web/app/uploads/
+      - ./wordpress/web/app/plugins/:/var/www/html/web/app/plugins/
+      - ./wordpress/web/app/themes/:/var/www/html/web/app/themes/
+      - ./wordpress/web/app/assets/:/var/www/html/web/app/assets/
+    ports:
+      - ${WORDPRESS_PORT:-8060}:80
+    restart: always
+  mariadb:
+    image: mariadb:11.1.2
+    environment:
+      - MARIADB_RANDOM_ROOT_PASSWORD=true
+      - MARIADB_DATABASE=${MARIADB_DATABASE}
+      - MARIADB_USER=${MARIADB_USER}
+      - MARIADB_PASSWORD=${MARIADB_PASSWORD}
+    volumes: 
+      - mariadb-data:/var/lib/mysql/
+    restart: always
+
+volumes:
+  mariadb-data:
